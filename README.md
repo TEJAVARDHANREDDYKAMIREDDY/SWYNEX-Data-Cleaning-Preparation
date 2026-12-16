@@ -89,13 +89,8 @@ The cleaned dataset is now ready for further data analysis and visualization.
 ```text
 SWYNEX-Data-Cleaning-Preparation/
 │
-├── Dataset/
-│   ├── Raw_Dataset.csv
-│   └── Cleaned_Dataset.csv
-│
-├── Notebook/
-│   └── Data_Cleaning.ipynb
-│
+├── Loan Approval Prediction Dataset1.csv
+├── Cleaned_Loan Approval Prediction Dataset.csv
 └── README.md
 ```
 
